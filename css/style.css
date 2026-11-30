@@ -618,6 +618,19 @@ p + p {
   font-weight: 600;
 }
 
+a.tba-text:hover {
+  color: var(--color-primary-dark);
+}
+
+.footer-map {
+  display: block;
+  width: 100%;
+  height: 170px;
+  margin-top: var(--space-4);
+  border: 1px solid var(--color-primary-200);
+  border-radius: var(--radius-lg);
+}
+
 .footer-edition-year {
   font-family: var(--font-heading);
   font-weight: 700;
@@ -1160,19 +1173,6 @@ a.link-modern:hover::after {
 
 .btn-apply:active {
     transform: translateY(0) scale(0.98);
-}
-
-.pulse-glow {
-    animation: pulse-glow 2s infinite;
-}
-
-@keyframes pulse-glow {
-    0%, 100% {
-        box-shadow: 0 4px 20px rgba(16, 185, 129, 0.4);
-    }
-    50% {
-        box-shadow: 0 4px 30px rgba(16, 185, 129, 0.6), 0 0 40px rgba(16, 185, 129, 0.3);
-    }
 }
 
 .btn-secondary-hero {
@@ -1854,7 +1854,172 @@ a.link-modern:hover::after {
 }
 
 /* ============================================
-   18. ACCESSIBILITY - REDUCED MOTION
+   18. APPLICATION COUNTDOWN (js/apply.js)
+   ============================================ */
+
+/* Sits on dark backgrounds: the hero and .soon-card. */
+.countdown {
+  margin-bottom: 2rem;
+}
+
+.countdown-label {
+  margin-bottom: 10px;
+  color: #93c5fd;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.countdown-units {
+  display: flex;
+  gap: 10px;
+}
+
+.countdown--center .countdown-units {
+  justify-content: center;
+}
+
+.countdown-unit {
+  min-width: 78px;
+  padding: 12px 10px 10px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.countdown-value {
+  display: block;
+  color: white;
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-unit-label {
+  display: block;
+  margin-top: 6px;
+  color: #bfdbfe;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Last three days before applications close */
+.countdown.is-urgent .countdown-label {
+  color: #fdba74;
+}
+
+/* After the deadline js/apply.js adds this to <html>, hiding every Apply button. */
+.applications-closed [data-apply] {
+  display: none !important;
+}
+
+/* ============================================
+   19. HOSTS & PARTNERS CARDS
+   ============================================ */
+
+/* Every logo sits in the same fixed frame so wide, round and stacked logos
+   read at a similar size. */
+.partner-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.partner-card {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 calc((100% - 48px) / 3);
+  min-width: 260px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: white;
+  border: 1px solid var(--color-gray-200);
+  box-shadow: var(--shadow-md);
+}
+
+.partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+  padding: 24px 32px;
+  border-bottom: 1px solid var(--color-gray-100);
+}
+
+/* Wide wordmarks are capped narrower so they do not outweigh round emblems. */
+.partner-logo img {
+  max-width: min(100%, 210px);
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.partner-logo img.is-round {
+  border-radius: 50%;
+}
+
+.partner-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.partner-role {
+  align-self: flex-start;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-100);
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.partner-name {
+  margin: 12px 0 8px;
+  color: #111827;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.partner-body p {
+  margin-bottom: 0;
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.partner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 16px;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--duration-fast);
+}
+
+.partner-link:hover {
+  color: var(--color-primary-dark);
+}
+
+/* ============================================
+   20. ACCESSIBILITY - REDUCED MOTION
    ============================================ */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1877,9 +2042,5 @@ a.link-modern:hover::after {
   
   .india-flag-svg .flag-cloth {
     animation: none !important;
-  }
-  
-  .pulse-glow {
-    animation: none;
   }
 }
