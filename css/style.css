@@ -1911,6 +1911,28 @@ a.link-modern:hover::after {
   text-transform: uppercase;
 }
 
+/* Phones: the four tiles share the row instead of each holding 78px. */
+@media (max-width: 640px) {
+  .countdown-units {
+    gap: 6px;
+  }
+
+  .countdown-unit {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 10px 4px 8px;
+  }
+
+  .countdown-value {
+    font-size: 1.5rem;
+  }
+
+  .countdown-unit-label {
+    font-size: 0.58rem;
+    letter-spacing: 0;
+  }
+}
+
 /* Last three days before applications close */
 .countdown.is-urgent .countdown-label {
   color: #fdba74;
