@@ -1854,7 +1854,7 @@ a.link-modern:hover::after {
 }
 
 /* ============================================
-   18. APPLICATION COUNTDOWN (js/apply.js)
+   18. EVENT COUNTDOWN (js/countdown.js)
    ============================================ */
 
 /* Sits on dark backgrounds: the hero and .soon-card. */
@@ -1931,16 +1931,6 @@ a.link-modern:hover::after {
     font-size: 0.58rem;
     letter-spacing: 0;
   }
-}
-
-/* Last three days before applications close */
-.countdown.is-urgent .countdown-label {
-  color: #fdba74;
-}
-
-/* After the deadline js/apply.js adds this to <html>, hiding every Apply button. */
-.applications-closed [data-apply] {
-  display: none !important;
 }
 
 /* ============================================
