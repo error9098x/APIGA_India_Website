@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Program - APIGA India 2027 (Coming Soon)</title>
-    <meta name="description" content="APIGA India 2027 runs on 1-2 February 2027 at Presidency University, Bengaluru. The full programme will be announced soon; explore the 2026 and 2025 schedules in the meantime.">
+    <title>Program - APIGA India 2027</title>
+    <meta name="description" content="Two-day program for APIGA India 2027, 1-2 February 2027 at Presidency University, Bengaluru: talks, panels and the Model ICANN Conference.">
     <meta property="og:title" content="Program - APIGA India 2027">
-    <meta property="og:description" content="The APIGA India 2027 programme will be announced soon.">
+    <meta property="og:description" content="Two-day program for APIGA India 2027, 1-2 February 2027 at Presidency University, Bengaluru: talks, panels and the Model ICANN Conference.">
     <meta property="og:image" content="https://apigaindia.in/images/home_page_logo.png">
     <meta property="og:url" content="https://apigaindia.in/pages/program.html">
     <meta property="og:type" content="website">
@@ -92,6 +92,11 @@
         .stat-value { font-family:'Space Grotesk',sans-serif; font-size:1.8rem; font-weight:700; color:#2463eb; line-height:1; }
         .stat-label { font-size:0.72rem; font-weight:600; text-transform:uppercase; letter-spacing:0.07em; color:#94a3b8; margin-top:4px; }
 
+        .speaker-list { list-style:none; margin:8px 0 0; padding:0; display:grid; grid-template-columns:max-content minmax(0,1fr); gap:6px 10px; align-items:baseline; font-size:0.875rem; color:#374151; }
+        .speaker-list li { display:contents; }
+        #program-2027 .session-body p { margin-top:0; margin-bottom:4px; }
+        .speaker-role { font-size:0.75rem; font-weight:600; color:#4b5563; }
+
         .legend { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:1.5rem; }
         .legend-item { display:flex; align-items:center; gap:5px; font-size:0.75rem; font-weight:600; color:#374151; }
         .legend-dot { width:10px; height:10px; border-radius:50%; }
@@ -132,29 +137,323 @@
 
         <!-- ===================== 2027 ===================== -->
         <div id="program-2027" class="program-year">
-            <div class="soon-card text-center">
-                <div class="soon-badge">APIGA India 2027</div>
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">Program Coming Soon</h2>
-                <p class="text-lg max-w-2xl mx-auto mb-0">Sessions, speakers and timings for APIGA India 2027 will be published here once confirmed.</p>
-                <div class="tba-grid max-w-3xl mx-auto text-left">
-                    <div class="tba-tile">
-                        <div class="tba-label"><i class="fas fa-calendar-alt"></i> Dates</div>
-                        <div class="tba-value">1&ndash;2 February 2027</div>
-                    </div>
-                    <div class="tba-tile">
-                        <div class="tba-label"><i class="fas fa-map-marker-alt"></i> Venue</div>
-                        <div class="tba-value">Presidency University, Bengaluru</div>
-                    </div>
-                    <div class="tba-tile">
-                        <div class="tba-label"><i class="fas fa-microphone"></i> Speakers</div>
-                        <div class="tba-value">Coming soon</div>
+        <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-gray-600 mb-6">
+            <span><i class="fas fa-calendar-alt mr-1"></i> 1&ndash;2 February 2027</span>
+            <span><i class="fas fa-map-marker-alt mr-1"></i> Presidency University, Bengaluru</span>
+            <span><i class="fas fa-clock mr-1"></i> All times in IST</span>
+        </div>
+        <div class="stats-bar" data-aos="fade-up">
+            <div class="stat-item"><div class="stat-value">2</div><div class="stat-label">Days</div></div>
+            <div class="stat-item"><div class="stat-value">6</div><div class="stat-label">Talks</div></div>
+            <div class="stat-item"><div class="stat-value">3</div><div class="stat-label">Panels</div></div>
+            <div class="stat-item"><div class="stat-value">4</div><div class="stat-label">Roleplay Sessions</div></div>
+        </div>
+        <div class="legend" data-aos="fade-up">
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-ceremony)"></div>Main Session</div>
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-talk)"></div>Talk</div>
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-panel)"></div>Panel</div>
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-conference)"></div>Roleplay (Model ICANN)</div>
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-network)"></div>Registration</div>
+            <div class="legend-item"><div class="legend-dot" style="background:var(--c-break)"></div>Break</div>
+        </div>
+        <div class="day-tabs" data-aos="fade-up" role="tablist">
+            <button type="button" role="tab" aria-selected="true" class="day-tab active" onclick="showDay('day1-2027',this)">Day 1<span class="date-label">Mon, 1 Feb 2027</span></button>
+            <button type="button" role="tab" aria-selected="false" class="day-tab" onclick="showDay('day2-2027',this)">Day 2<span class="date-label">Tue, 2 Feb 2027</span></button>
+        </div>
+        <div id="day1-2027" class="day-content">
+            <div class="timeline">
+                <div class="session-card t-network">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-network)"></div></div>
+                    <div class="session-body bg-network t-network">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#065f46">8:30 &ndash; 9:00 AM</span>
+                            <span class="type-pill t-network"><span><i class="fas fa-id-badge mr-1"></i>Registration</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Registration and Networking</p>
                     </div>
                 </div>
-                <div class="flex flex-col sm:flex-row justify-center gap-3">
-                    <a href="https://www.linkedin.com/company/apiga-india/" target="_blank" rel="noopener noreferrer" class="btn btn-light"><i class="fab fa-linkedin"></i> Follow for updates</a>
-                    <a href="#2026" data-year="2026" class="btn btn-ghost-light"><i class="fas fa-clock-rotate-left"></i> See the 2026 program</a>
+                <div class="session-card t-ceremony">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-ceremony)"></div></div>
+                    <div class="session-body bg-ceremony t-ceremony">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#92400e">9:00 &ndash; 10:00 AM</span>
+                            <span class="type-pill t-ceremony"><span><i class="fas fa-star mr-1"></i>Main Session 1</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Inaugural Session</p>
+                        <p class="text-gray-500 text-sm mb-1">Welcome, lighting of the lamp, addresses and vote of thanks</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Welcome</span> <span><strong>Adarsh B U</strong>, ISOC Bengaluru</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Representative</strong>, Presidency University</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Samiran Gupta</strong>, ICANN</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Dhruv Dhody</strong>, IAB, IETF</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">10:00 &ndash; 10:30 AM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-mug-hot mr-1"></i>Tea Break</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Tea Break and Photo Session</p>
+                    </div>
+                </div>
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">10:30 &ndash; 11:00 AM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 1</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Internet Governance 101</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Barkha Manral</strong></span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Adarsh B U</strong>, ISOC Bengaluru</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">11:00 &ndash; 11:45 AM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 2</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Who Shapes the Internet? Understanding the Role of IETF and IAB</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Dhruv Dhody</strong>, IAB, IETF</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">11:45 AM &ndash; 12:30 PM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 3</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Names and Numbers in the Internet (DNS and ICANN)</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Barkha Manral</strong></span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Venkateshwar</strong></span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Balaji Rajendran</strong>, CDAC</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-panel">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-panel)"></div></div>
+                    <div class="session-body bg-panel t-panel">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#4c1d95">12:30 &ndash; 1:15 PM</span>
+                            <span class="type-pill t-panel"><span><i class="fas fa-comments mr-1"></i>Panel 1</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Bridging the Digital Divide</p>
+                        <p class="text-gray-500 text-sm mb-1">Birds of a Feather session</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Moderator</span> <span><strong>Sameer Gahlot</strong>, NIXI</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Representative</strong>, Presidency University</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Representative</strong>, ISOC Bengaluru</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Balaji Rajendran</strong>, CDAC</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">1:15 &ndash; 2:00 PM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-utensils mr-1"></i>Lunch</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Lunch Break</p>
+                    </div>
+                </div>
+                <div class="session-card t-panel">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-panel)"></div></div>
+                    <div class="session-body bg-panel t-panel">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#4c1d95">2:00 &ndash; 3:00 PM</span>
+                            <span class="type-pill t-panel"><span><i class="fas fa-comments mr-1"></i>Panel 2</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Regional and Global Internet Governance: Local APIGA Chapters</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Moderator</span> <span><strong>Amrutha M</strong>, ISOC Bengaluru</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Barkha Manral / Sameer Gahlot</strong>, APIGA India</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Bibek Silwal</strong>, APIGA Nepal</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Udeep Baral</strong>, APIGA Nepal</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Nawal Munir</strong>, APIGA Pakistan</span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Aris Ignacio</strong>, APIGA Philippines</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-conference">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-conference)"></div></div>
+                    <div class="session-body bg-conference t-conference">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#7c2d12">3:00 &ndash; 3:30 PM</span>
+                            <span class="type-pill t-conference"><span><i class="fas fa-landmark mr-1"></i>Roleplay 1</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Briefing of Model ICANN, Group Formation and Preparation</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Moderator / Speaker</span> <span><strong>Barkha Manral</strong></span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-panel">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-panel)"></div></div>
+                    <div class="session-body bg-panel t-panel">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#4c1d95">3:30 &ndash; 4:15 PM</span>
+                            <span class="type-pill t-panel"><span><i class="fas fa-comments mr-1"></i>Panel 3</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Overview of IGF, the Global Multistakeholder Model and Ongoing Multilateral Processes</p>
+                        <p class="text-gray-500 text-sm mb-1">GDC, NETmundial and WSIS+20</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Amrita Choudhary</strong>, CCAOI</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">4:15 &ndash; 4:30 PM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-mug-hot mr-1"></i>Tea Break</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Tea Break</p>
+                    </div>
+                </div>
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">4:30 &ndash; 5:15 PM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 4</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">APNIC and Policy Development Process at APNIC</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Dave Phelan</strong>, APNIC</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-conference">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-conference)"></div></div>
+                    <div class="session-body bg-conference t-conference">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#7c2d12">5:15 &ndash; 5:45 PM</span>
+                            <span class="type-pill t-conference"><span><i class="fas fa-landmark mr-1"></i>Roleplay 2</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Day 1 Review and Experience Sharing</p>
+                        <p class="text-gray-500 text-sm mb-1">Preparation for the ICANN Model Conference</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Led by</span> <span><strong>Team APIGA India and ISOC Bengaluru</strong></span></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
+        </div>
+        <div id="day2-2027" class="day-content hidden">
+            <div class="timeline">
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">9:00 &ndash; 10:00 AM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 5</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">ICANN: Overview of SOs and ACs and Policy Development Process</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Yash Agarwal</strong>, ICANN</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">10:00 &ndash; 10:15 AM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-mug-hot mr-1"></i>Tea Break</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Tea Break</p>
+                    </div>
+                </div>
+                <div class="session-card t-conference">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-conference)"></div></div>
+                    <div class="session-body bg-conference t-conference">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#7c2d12">10:15 &ndash; 11:15 AM</span>
+                            <span class="type-pill t-conference"><span><i class="fas fa-landmark mr-1"></i>Roleplay 3</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Model ICANN Conference: Part 1</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Led by</span> <span><strong>Team APIGA India and ISOC Bengaluru</strong></span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-talk">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-talk)"></div></div>
+                    <div class="session-body bg-talk t-talk">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#1e3a8a">11:15 AM &ndash; 12:00 PM</span>
+                            <span class="type-pill t-talk"><span><i class="fas fa-bolt mr-1"></i>Talk 6</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">What Next: Participation in the IG Ecosystem and ICANN</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Barkha Manral</strong></span></li>
+                            <li><span class="speaker-role">Speaker</span> <span><strong>Amrutha M</strong></span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">12:00 &ndash; 1:00 PM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-utensils mr-1"></i>Lunch</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Lunch Break</p>
+                    </div>
+                </div>
+                <div class="session-card t-conference">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-conference)"></div></div>
+                    <div class="session-body bg-conference t-conference">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#7c2d12">1:00 &ndash; 2:00 PM</span>
+                            <span class="type-pill t-conference"><span><i class="fas fa-landmark mr-1"></i>Roleplay 4</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Model ICANN Conference: Part 2</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Led by</span> <span><strong>Team APIGA India and ISOC Bengaluru</strong></span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="session-card t-break">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-break)"></div></div>
+                    <div class="session-body bg-break t-break">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#6b7280">2:00 &ndash; 2:30 PM</span>
+                            <span class="type-pill t-break"><span><i class="fas fa-mug-hot mr-1"></i>Tea Break</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Tea Break and Photo Session</p>
+                    </div>
+                </div>
+                <div class="session-card t-ceremony">
+                    <div class="session-icon-col"><div class="session-dot" style="background:var(--c-ceremony)"></div></div>
+                    <div class="session-body bg-ceremony t-ceremony">
+                        <div class="flex flex-wrap items-center gap-2 mb-1">
+                            <span class="font-bold text-sm" style="color:#92400e">2:30 &ndash; 4:00 PM</span>
+                            <span class="type-pill t-ceremony"><span><i class="fas fa-star mr-1"></i>Main Session 2</span></span>
+                        </div>
+                        <p class="text-gray-800 font-semibold mb-1">Valedictory Session</p>
+                        <p class="text-gray-500 text-sm mb-1">Addresses, certificate distribution and vote of thanks</p>
+                        <ul class="speaker-list">
+                            <li><span class="speaker-role">Address</span> <span><strong>Representative</strong>, Presidency University</span></li>
+                            <li><span class="speaker-role">Vote of thanks</span> <span><strong>Adarsh B U</strong>, ISOC Bengaluru</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
         </div>
 
         <!-- ===================== 2026 ===================== -->
@@ -753,7 +1052,7 @@
 <script src="../js/main_component.js"></script>
 <script>
     AOS.init({ duration: 600, once: true });
-    // Edition switch: 2027 (coming soon) by default, #2026 and #2025 open past schedules.
+    // Edition switch: 2027 by default, #2026 and #2025 open past schedules.
     function showYear(year) {
         if (!document.getElementById('program-' + year)) year = '2027';
         document.querySelectorAll('.program-year').forEach(el => el.classList.toggle('hidden', el.id !== 'program-' + year));
