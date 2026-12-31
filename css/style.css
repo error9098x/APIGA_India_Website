@@ -1698,6 +1698,40 @@ a.link-modern:hover::after {
   color: #6b7280;
 }
 
+/* Cards with a gender tag on the right (2027 onwards). */
+.participant-grid--tagged {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+.participant-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.participant-info .participant-meta {
+  margin-top: 2px;
+  font-size: 0.82rem;
+  color: #4b5563;
+}
+
+.gender-tag {
+  flex-shrink: 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.gender-tag--female {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.gender-tag--male {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
 /* ============================================
    17. SID INDIA PAGE + ANNOUNCEMENT UTILITIES
    ============================================ */
